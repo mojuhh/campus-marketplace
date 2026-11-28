@@ -1,2 +1,14 @@
-# campus-marketplace
-An E-Commerce application built entirely in Java. The UI is made with JavaFX. This software has a 3-tiered architectural design with a Presentation Layer(The UI), Business Logic Layer(handles the control and flow of data and required calculations), and a Database Layer(for filtering and storing the data received from the Business Layer).
+# Campus Marketplace
+
+A JavaFX e-commerce application organized into three layers:
+- `com.campusmarketplace.ui`: JavaFX views, components, and scene navigation
+- `com.campusmarketplace.bl`: Domain models, controllers, repositories, and payment strategies
+- `com.campusmarketplace.db`: Data access objects and local persistent storage
+
+## Run (JDK 25+ and Maven)
+
+```powershell
+mvn javafx:run
+```
+
+The app stores local runtime data in `data/campus_marketplace.db`; this file is excluded from Git.

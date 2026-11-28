@@ -1,0 +1,5 @@
+/target/
+/out/
+/.fx-cache/
+/dependency-reduced-pom.xml
+/data/campus_marketplace.db
